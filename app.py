@@ -410,7 +410,7 @@ def reset_password(user_id):
 @login_required
 def add_hours(user_id):
     coordinator_required()
-    student = User.query.get_or_404(user_id) 
+    student = User.query.get_or_404(user_id)
     form = ManualHoursForm()
     if form.validate_on_submit():
         submission = HourSubmission(
