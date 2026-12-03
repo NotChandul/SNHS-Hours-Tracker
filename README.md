@@ -67,13 +67,13 @@ a coordinator:
 
 ## NOTICE
 
-This web application was made with the help of AI GENERATED CODE, - Claude Code. This project was simply an application that allows me to help out a school club I am apart of while being able to experiment with AI. Instead of taking on the role of creating each line of code, I instead took the chance to act as a lead developer/project manager. 
+This web application was made with the help of AI GENERATED CODE, - Claude Code and Gemini. This project was simply an application that allows me to help out a school club I am apart of while being able to experiment with AI. Instead of taking on the role of creating each line of code, I instead took the chance to act as a lead developer/project manager. 
 
 Through this project I was able to debug and tweak any of the code that was generated. I was able to improve my problem solving and critical thinking skills while working on this project. I ran into issues such as website security, responsiveness on different screens, and errors when students submit hours into the portal.
 
 ## How has this project helped the club
 
-This project is currently used by ____ members and _____ faculty members apart of the National Science Honors Society at Northwest High School. Before this application was created, coordinators tracking hours would use a google spread sheet and document each students service hours through physical paper slips. With this method of tracking hours, the spread sheet was often times not updated frequently or paper slips that students turned in would end up being lost or never entered into the spread sheet.
+This project is currently used by 80+ members and 2 faculty members apart of the National Science Honors Society at Northwest High School. Before this application was created, coordinators tracking hours would use a google spread sheet and document each students service hours through physical paper slips. With this method of tracking hours, the spread sheet was often times not updated frequently or paper slips that students turned in would end up being lost or never entered into the spread sheet.
 
 I personally spent an entire 45 minute lunch break going through a stack of student slips and entering them into the google spread sheet. It was tedious and time-consuming, having to find each individual student and enter their hours. 
 
